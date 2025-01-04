@@ -1,4 +1,10 @@
 Lỗi CB1 sai klipper version: Via SSH, go to ~/klipper, run make menuconfig, set the MCU to **Linux Process**, quit and save, then run make. Also. your klipper version on your mainboard is way old, it could do with an update too. Then make flash
+Measurement réonance
+
+`sudo apt update`
+`sudo apt install python3-numpy python3-matplotlib libatlas-base-dev libopenblas-dev`
+
+`~/klippy-env/bin/python -c 'import numpy;'`
 
 
 
