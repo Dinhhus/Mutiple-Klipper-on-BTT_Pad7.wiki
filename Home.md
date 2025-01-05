@@ -6,8 +6,9 @@ Measurement réonance
 
 `~/klippy-env/bin/python -c 'import numpy;'`
 
+`accelerometer_query`
 
-
+=================================================================================================================
 
 https://www.youtube.com/watch?v=ggr2y_4TFCA
 
